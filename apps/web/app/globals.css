@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #F3F5F7;
+  color: #1F2937;
+}

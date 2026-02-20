@@ -1,0 +1,9 @@
+{
+  "model": "row-level-tenant-id-with-policy-enforcement",
+  "jurisdictions": ["GDPR", "CCPA"],
+  "policy": {
+    "tenantIdField": "tenant_id",
+    "requireTenantContext": true,
+    "auditTenantAccess": true
+  }
+}

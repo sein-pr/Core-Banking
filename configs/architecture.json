@@ -1,0 +1,5 @@
+{
+  "gateA": "hybrid-nextjs-app-and-vite-playground",
+  "gateB": "row-level-tenant-id-with-policies",
+  "gateC": "hybrid-llm-managed-plus-self-hosted-for-sensitive-workloads"
+}

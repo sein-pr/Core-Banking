@@ -1,0 +1,8 @@
+{
+  "environments": [
+    {"name": "dev", "dataResidency": "regional", "featureFlags": true},
+    {"name": "sit", "dataResidency": "regional", "featureFlags": true},
+    {"name": "uat", "dataResidency": "regional", "featureFlags": true},
+    {"name": "prod", "dataResidency": "contractual", "featureFlags": false}
+  ]
+}

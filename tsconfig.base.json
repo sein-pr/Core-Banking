@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "jsx": "preserve",
+    "baseUrl": ".",
+    "paths": {
+      "@sm/ui": ["packages/ui/src/index.ts"],
+      "@sm/ui/*": ["packages/ui/src/*"]
+    }
+  }
+}

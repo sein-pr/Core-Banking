@@ -1,0 +1,10 @@
+{
+  "hosting": "hybrid",
+  "piiPolicy": {
+    "allowed": false,
+    "redaction": "tokenize",
+    "retentionDays": 30
+  },
+  "auditLogs": true,
+  "humanApproval": ["high-risk-decision", "regulatory-report"]
+}

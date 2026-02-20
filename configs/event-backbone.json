@@ -1,0 +1,6 @@
+{
+  "provider": "kafka",
+  "topics": ["tenant.events", "iam.events", "cif.events", "ledger.events", "audit.events"],
+  "schemaRegistry": "planned",
+  "deadLetterQueue": "audit.events.dlq"
+}
